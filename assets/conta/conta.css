@@ -1,0 +1,98 @@
+#tev-account-controls {
+  padding-block: 10px;
+}
+#tev-account-controls p {
+  margin: 0.5rem 0 0.7rem;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+#tev-account-controls h4 {
+  margin: 0.5rem 0;
+}
+#tev-account-controls button {
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 12px;
+  margin: 5px 0;
+  text-align: center;
+  border: 0;
+  border-radius: 10px;
+  font: inherit;
+  font-weight: 600;
+}
+#tev-account-controls .acct-provider {
+  background: var(--tint);
+  color: var(--accent);
+}
+#tev-account-controls .acct-apple {
+  background: #000;
+  padding: 0;
+}
+#tev-account-controls .acct-apple img {
+  width: 240px;
+  height: auto;
+  max-width: 100%;
+  display: block;
+  margin: auto;
+}
+#tev-account-controls .acct-quiet,
+#tev-account-controls .acct-danger {
+  text-align: start;
+  background: transparent;
+  color: var(--accent);
+  padding-inline: 3px;
+}
+#tev-account-controls .acct-danger {
+  color: light-dark(#aa2334, #ff9b9d);
+}
+#tev-account-controls .acct-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-block: 10px;
+}
+#tev-account-controls .acct-profile img {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+#tev-account-controls .acct-profile p {
+  margin: 2px 0;
+}
+#tev-account-controls .acct-avatars {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(76px, 1fr));
+  gap: 5px;
+}
+#tev-account-controls .acct-avatars button {
+  display: grid;
+  place-items: center;
+  gap: 4px;
+  font-size: 12px;
+  background: var(--base);
+  color: var(--ink);
+  padding: 6px 2px;
+}
+#tev-account-controls .acct-avatars button[aria-pressed='true'] {
+  outline: 2px solid var(--accent);
+}
+#tev-account-controls .acct-avatars img {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+}
+#tev-account-controls .acct-status {
+  color: var(--accent);
+  font-size: 0.92rem;
+}
+#tev-account-controls .acct-method {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+#tev-account-controls .acct-method select {
+  font: inherit;
+  min-height: 44px;
+}

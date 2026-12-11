@@ -1,4 +1,4 @@
-# Score TEV RCOG — Calculadora
+# TEV Obstétrico — calculadora web
 
 **Aplicativo:** https://rcog.orquestrator.ai/
 
@@ -8,9 +8,10 @@ Calculadora web responsiva do score de fatores de risco para tromboembolismo ven
 
 - Permite marcar e desmarcar os fatores de risco.
 - Atualiza o **score acumulado em tempo real**.
-- Trata a obesidade conforme a pontuação do material-base: **IMC ≥30 = 1 ponto** e **IMC ≥40 = 2 pontos**.
+- Usa o IMC do início da gestação. De 30 a menos de 40 vale 1 ponto, de 40 a menos de 50 vale 2, e a partir de 50 vale 4. Selecionar outra faixa substitui a anterior.
+- Distingue a avaliação durante a gestação e no puerpério. O perfil permite ajustar a aparência e entrar na Conta Orquestrator com Apple, Google ou GitHub.
 - Funciona em Safari/iPhone, Chrome/Android, Samsung Internet e navegadores modernos de desktop.
-- Não depende de servidor, banco de dados ou bibliotecas externas; toda a lógica roda no próprio navegador.
+- O cálculo roda no navegador e pode ser usado sem conta. A autenticação opcional usa o Firebase da Orquestrator.
 - Possui ícone e manifest para melhor experiência ao adicionar à tela inicial.
 
 ## Acesso rápido
@@ -19,15 +20,15 @@ Calculadora web responsiva do score de fatores de risco para tromboembolismo ven
 
 ## Referência e escopo
 
-O conteúdo clínico foi estruturado a partir do score do Royal College of Obstetricians and Gynaecologists (RCOG) para fatores de risco de TEV na gestação e no puerpério. Esta ferramenta é **educacional** e não substitui julgamento clínico, protocolos institucionais nem consulta à diretriz original vigente.
+A pontuação segue o [Apêndice I do posicionamento de setembro de 2026 sobre a Green-top Guideline nº 37a](https://www.rcog.org.uk/media/bzkdicre/position-statement-gtg37a-final-version.pdf#page=3). A interface web leva ao navegador a experiência do TEV Obstétrico para iPhone, versão 1.0 (build 4), com redação e apresentação da Orquestrator. Esta ferramenta é **educacional** e não substitui julgamento clínico, protocolos institucionais nem consulta à diretriz original vigente.
 
 ## Privacidade
 
-Nenhum dado digitado ou seleção realizada é enviado para servidor. A calculadora funciona integralmente no navegador.
+Os fatores e a pontuação permanecem na memória da página. Sessão e dados de perfil da Conta Orquestrator são tratados separadamente. Consulte a [política da versão web](privacidade.html).
 
-Acima do rodapé da casa [Orquestrator](https://orquestrator.ai/) ficam [Termos de uso](termos.html), [Privacidade](privacidade.html), [Cookies e anúncios](anuncios.html) e a [Autoria do código](autoria.html). A barra do alto e o rodapé são os da casa: os arquivos deles moram em `casa/` e são gerados no repositório do site (`scripts/casas-2/parada.mjs`); não editar à mão.
+Acima do rodapé da casa [Orquestrator](https://orquestrator.ai/) ficam [Termos de uso](termos.html), [Privacidade](privacidade.html), [Cookies e anúncios](anuncios.html) e a [Autoria do código](autoria.html). A calculadora usa o cabeçalho do TEV Obstétrico. O rodapé e os componentes institucionais das páginas de políticas usam os arquivos de `casa/`, gerados no repositório do site por `scripts/casas-2/parada.mjs`.
 
-Na versão de 23/11/2026 não há publicidade, analytics ou cookies de aplicação. As políticas preveem a possibilidade de anúncios futuros; essa previsão não ativa anúncios nem equivale a consentimento para rastreamento. Antes de integrar um provedor, revisar os documentos e implementar as escolhas de privacidade necessárias à integração real.
+As [preferências de visitas](preferencias-de-visitas/) controlam a medição de uso pelo Contagem.
 
 ## Autoria e licença
 

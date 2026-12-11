@@ -1,14 +1,14 @@
 {
-  "name": "Score TEV RCOG",
-  "short_name": "TEV RCOG",
-  "description": "Calculadora educacional do score de risco para tromboembolismo venoso em obstetrícia.",
+  "name": "TEV Obstétrico",
+  "short_name": "TEV Obstétrico",
+  "description": "Calculadora educacional de fatores de risco de tromboembolismo venoso na gestação e no puerpério.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#eef3f6",
-  "theme_color": "#7f004c",
+  "background_color": "#f2f2f7",
+  "theme_color": "#ffffff",
   "icons": [
-    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
-    {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "assets/tev/app-icon-512.png", "sizes": "512x512", "type": "image/png"}
   ]
 }
