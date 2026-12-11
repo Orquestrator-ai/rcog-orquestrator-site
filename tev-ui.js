@@ -131,14 +131,25 @@ configurePreference('table-theme', 'table', 'tev.tema', 'pontos');
 
 const profile = document.getElementById('account-sheet');
 const about = document.getElementById('about-sheet');
-document.getElementById('open-profile').addEventListener('click', () => {
-  profile.showModal();
+const sheetOpeners = new Map();
+function openSheet(sheet, opener) {
+  sheetOpeners.set(sheet, opener);
+  opener.focus({ preventScroll: true });
+  sheet.showModal();
+}
+document.getElementById('open-profile').addEventListener('click', event => {
+  openSheet(profile, event.currentTarget);
   document.dispatchEvent(new CustomEvent('tev:perfil-aberto'));
 });
 for (const id of ['profile-method', 'open-method']) {
-  document.getElementById(id).addEventListener('click', () => about.showModal());
+  document.getElementById(id).addEventListener('click', event => openSheet(about, event.currentTarget));
 }
 for (const sheet of [profile, about]) {
+  sheet.addEventListener('close', () => {
+    if (sheet.open) return;
+    sheetOpeners.get(sheet)?.focus({ preventScroll: true });
+    sheetOpeners.delete(sheet);
+  });
   sheet.querySelector('[data-close]').addEventListener('click', () => sheet.close());
   sheet.addEventListener('click', event => {
     if (event.target !== sheet) return;
